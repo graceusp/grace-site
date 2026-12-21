@@ -155,8 +155,9 @@ export default function Header() {
               <button className="nav-link text-sm font-semibold text-gray-800 hover:text-pink-600 transition-colors flex items-center gap-1">
                 TECH SCHOOL <FiChevronDown className="text-xs" />
               </button>
+             {/* =============== MUDEM O CONTEUDO DA TECHSCHOOL AQUI ============= */}
               <div className="absolute top-full left-0 mt-2 w-56 bg-white shadow-xl rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-gray-100">
-                <a href="https://grace.icmc.usp.br/techschool2027/index.html" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors" target="_blank" rel="noopener noreferrer">
+                <a href="/techschool-2027" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors" target="_blank" rel="noopener noreferrer">
                   TECHSCHOOL 2027
                 </a>
                 <a href="https://grace.icmc.usp.br/techschool2026/index.html" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors" target="_blank" rel="noopener noreferrer">

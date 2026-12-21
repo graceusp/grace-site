@@ -28,7 +28,7 @@ const slides: Slide[] = [
     title: 'Techschool 2027.',
     highlight: 'Inscrições em breve!',
     description:
-      'Inscrições até 20/12 — resultado da 1ª chamada em 17/01. Equipe de até 5 integrantes e 1 professor(a) orientador. Para mais informações, entre em contato.',
+      'Inscrições até 10/01 — resultado da 1ª chamada em 17/01. Equipe de até 5 integrantes e 1 professor(a) orientador. Para mais informações, entre em contato.',
     cta: 'Saiba Mais',
     link: 'https://grace.icmc.usp.br/techschool2027/index.html',
     external: true,
