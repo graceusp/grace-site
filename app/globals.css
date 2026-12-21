@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/*techschool*/
+:root {
+  --font-montserrat: 'Montserrat', sans-serif;
+  --science-gothic: 'Science Gothic', sans-serif;
+}
+
+
 /* Smooth scroll behavior */
 html {
   scroll-behavior: smooth;
@@ -22,6 +29,8 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+
 
 /* Navigation Links */
 .nav-link {
@@ -147,10 +156,17 @@ html {
   transition: all 0.3s ease;
 }
 
+
 .card:hover {
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
   transform: translateY(-0.5rem);
 }
+
+.card-animation {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+
 
 /* Service Items */
 .service-item {

@@ -157,9 +157,9 @@ export default function Header() {
               </button>
              {/* =============== MUDEM O CONTEUDO DA TECHSCHOOL AQUI ============= */}
               <div className="absolute top-full left-0 mt-2 w-56 bg-white shadow-xl rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-gray-100">
-                <a href="/techschool-2027" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors" target="_blank" rel="noopener noreferrer">
+                <Link href="/techschool-2027" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors">
                   TECHSCHOOL 2027
-                </a>
+                </Link>
                 <a href="https://grace.icmc.usp.br/techschool2026/index.html" className="dropdown-item block px-4 py-3 text-sm text-gray-700 hover:text-pink-600 transition-colors" target="_blank" rel="noopener noreferrer">
                   TECHSCHOOL 2026
                 </a>
@@ -299,15 +299,13 @@ export default function Header() {
               </button>
               {openDropdown === 'techSchool' && (
                 <div className="pl-4 space-y-2">
-                  <a
-                    href="https://grace.icmc.usp.br/techschool2027/index.html"
+                  <Link
+                    href="/techschool-2027"
                     className="mobile-dropdown-item"
-                    target="_blank"
-                    rel="noopener noreferrer"
                     onClick={closeMobileMenu}
                   >
                     TECHSCHOOL 2027
-                  </a>
+                  </Link>
                   <a
                     href="https://grace.icmc.usp.br/techschool2026/index.html"
                     className="mobile-dropdown-item"

@@ -11,7 +11,6 @@ type Slide = {
   description: string;
   cta: string;
   link: string;
-  external?: boolean;
 };
 
 const slides: Slide[] = [
@@ -30,8 +29,7 @@ const slides: Slide[] = [
     description:
       'Inscrições até 10/01 — resultado da 1ª chamada em 17/01. Equipe de até 5 integrantes e 1 professor(a) orientador. Para mais informações, entre em contato.',
     cta: 'Saiba Mais',
-    link: 'https://grace.icmc.usp.br/techschool2027/index.html',
-    external: true,
+    link: '/techschool-2027',
   },
   {
     id: 3,
@@ -117,23 +115,12 @@ export default function Hero() {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.6, duration: 0.6 }}
             >
-              {slides[currentSlide].external ? (
-                <a
-                  href={slides[currentSlide].link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block bg-gradient-to-r from-pink-500 to-purple-500 text-white px-8 py-3 rounded-lg font-semibold hover:from-pink-600 hover:to-purple-600 transition-all duration-300"
-                >
-                  {slides[currentSlide].cta}
-                </a>
-              ) : (
-                <Link
-                  href={slides[currentSlide].link}
-                  className="inline-block bg-gradient-to-r from-pink-500 to-purple-500 text-white px-8 py-3 rounded-lg font-semibold hover:from-pink-600 hover:to-purple-600 transition-all duration-300"
-                >
-                  {slides[currentSlide].cta}
-                </Link>
-              )}
+              <Link
+                href={slides[currentSlide].link}
+                className="inline-block bg-gradient-to-r from-pink-500 to-purple-500 text-white px-8 py-3 rounded-lg font-semibold hover:from-pink-600 hover:to-purple-600 transition-all duration-300"
+              >
+                {slides[currentSlide].cta}
+              </Link>
             </motion.div>
           </motion.div>
         </AnimatePresence>

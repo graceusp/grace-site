@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Montserrat, Poppins, Science_Gothic } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -10,6 +10,19 @@ const poppins = Poppins({
   subsets: ["latin"],
   display: 'swap',
   variable: '--font-poppins',
+});
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-montserrat-loaded',
+});
+
+const scienceGothic = Science_Gothic({
+  weight: 'variable',
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-science-loaded',
 });
 
 export const metadata: Metadata = {
@@ -31,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-br" className={poppins.variable}>
+    <html lang="pt-br" className={`${poppins.variable} ${montserrat.variable} ${scienceGothic.variable}`}>
       <body className={`${poppins.className} antialiased`}>
         <Header />
         <main className="min-h-screen">
